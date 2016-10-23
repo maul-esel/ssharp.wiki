@@ -42,7 +42,7 @@ public IEnumerable<ICapability> AvailableCapabilities { get; }
 ```
 These capabilities can be static (e.g. always returning the same array) or dynamic (e.g. returning a list which is modified during execution).
 
-Additionally, each agent's `ReconfigurationStrategy` property must be initialized (see [Configuration]()).
+Additionally, each agent's `ReconfigurationStrategy` property must be initialized (see [ODP: Configuration](../Modelling-Systems-Based-on-ODP:-Configuration)).
 
 ### 5. Model
 As with all S\# models, there must be a class inheriting from `ModelBase` which integrates the different system components. Each agent's `Update()` method must be called in each system step, either manually or by including the agents as root components.
