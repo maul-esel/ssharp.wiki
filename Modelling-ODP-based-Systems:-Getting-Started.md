@@ -1,5 +1,3 @@
-# Modelling ODP-based Systems: Getting Started
-
 Distributed systems following the **Organic Design Pattern** can be modeled using the `SafetySharp.Odp` library which provides a common base for all such models. By implementing the Observer/Controller part of the system, it allows the user to focus on the functional part. In the following, a simple guideline to using this library is presented.
 
 ## Basics
