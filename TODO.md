@@ -25,7 +25,7 @@
 	* Capability.Execute() invokes BaseAgent.Produce(), .Process(), .Consume()
 * restrict access to allocatedRoles (?)
 * bool ICapability.IsEquivalentTo(ICapability)
-//* BaseAgent.InvariantPredicate: replace by type (class / struct?) with name, for debugging purposes
+* ~~BaseAgent.InvariantPredicate: replace by type (class / struct?) with name, for debugging purposes~~
 * initial configuration problematic
 	* time -- beginning, or during "runtime" of the system? (in specified step?)
 	* algorithm -- PhD thesis: local config algorithm bad for initial conf in some situations (robot cell)
