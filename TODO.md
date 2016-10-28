@@ -18,8 +18,8 @@
 * implement local reconfiguration
 	* microstep parallelism ? --> await, ...
 * remove BaseAgent.State ? <-->  maybe remove BaseAgent.ID, or improve
-* consider removing TTask parameter
-* consider removing TAgent parameter
+* ~~consider removing TTask parameter~~ [8dabd10a](../commit/8dabd10a)
+* ~~consider removing TAgent parameter~~ [88d7067b](../commit/88d7067b)
 * 3 capability subclasses (produce, process, consume)
 	* invariants
 	* Capability.Execute() invokes BaseAgent.Produce(), .Process(), .Consume()
