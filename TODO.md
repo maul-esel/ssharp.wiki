@@ -8,8 +8,8 @@
 
 # Odp library
 
-* BaseAgent._applicationTimes, _stepCounter, _roleApplications result in gigantic state space (see below)
-	* consider moving role selection code out of BaseAgent (also see next point)
+* ~~BaseAgent._applicationTimes, _stepCounter, _roleApplications result in gigantic state space (see below)~~ ([324ae5c0](../commit/324ae5c0))
+	* ~~consider moving role selection code out of BaseAgent (also see next point)~~
 * deadlock avoidance
 	* Robots: more than 1 resource in the system
 * IController, IReconfigurationStrategy should not inherit IComponent
