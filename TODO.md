@@ -48,3 +48,10 @@
 * document, comment
 * unit tests, simulation tests
 	* bestehende Tests: DCCA für tolerierbare, nicht-tol. Störungen, Heuristiken; Back-to-Back-testing
+
+# new problems
+
+* `NullReferenceException` in `FaultHelper.UndoActivation()`
+* MiniZinc controller problem in `FunctionalTests.Evaluation` ?
+* Incorrect minimal critical sets in pill production, especially `ForcedActivationIncompleteDcca`
+* excptions: no role found for resource request (in robots)
