@@ -55,3 +55,35 @@
 * MiniZinc controller problem in `FunctionalTests.Evaluation` ?
 * Incorrect minimal critical sets in pill production, especially `ForcedActivationIncompleteDcca`
 * excptions: no role found for resource request (in robots)
+
+# possible implementation of capability application
+```csharp
+interface ICapability {
+	void Execute(BaseAgent agent);
+	bool IsEquivalentTo(ICapability capability);
+	CapabilityType Type { get; }
+}
+interface ICapabilityHandler<T> where T : ICapability {
+	void ApplyCapability(T capability);
+}
+
+// separate from ICapability, so we don't have to carry the type parameter everywhere
+abstract class Capability<T> : ICapability where T : Capability<T> {
+	void Execute(BaseAgent agent) {
+		var handler = agent as ICapabilityHandler<T>;
+		if (handler == null)
+			throw new InvalidOperationException();
+		handler.ApplyCapability(this);
+	}
+}
+// maybe provide ProduceCapability, ConsumeCapability subclasses (no additional data)
+// but not ProcessCapability (will almost always require application-specific data)
+
+class RobotAgent : ICapabilityHandler<Produce>, ICapabilityHandler<Process>, ICapabilityHandler<Consume>
+{
+	void ApplyCapability(ProduceCapability c) { ... }
+	void ApplyCapability(ProcessCapability c) { ... }
+	void ApplyCapability(ConsumeCapability c) { ... }
+}
+enum CapabilityType { Produce, Process, Consume }
+```
